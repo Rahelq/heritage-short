@@ -7,4 +7,21 @@ __pycache__/
 .pytest_cache/
 .cache/
 *.pyc
-outputs/
+
+# Unnecessary backups
+outputs/backup_v1/
+outputs/narration_backup/
+
+# Intermediate production files
+outputs/clips/
+outputs/radio_cut/
+outputs/music/mixed_audio.wav
+
+# Narration experiments
+outputs/narration/test*.wav
+
+# Intermediate video assembly files
+outputs/final/visuals.mp4
+outputs/final/intro.mp4
+outputs/final/end_card.mp4
+outputs/final/video_list.txt
