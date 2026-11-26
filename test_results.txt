@@ -1,0 +1,24 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Hp\Documents\heritage-short\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Hp\Documents\heritage-short
+plugins: anyio-4.16.0
+collecting ... collected 15 items
+
+tests/test_pipeline.py::test_storyboard_schema PASSED                    [  6%]
+tests/test_pipeline.py::test_storyboard_validator PASSED                 [ 13%]
+tests/test_pipeline.py::test_invalid_storyboard PASSED                   [ 20%]
+tests/test_pipeline.py::test_shot_count PASSED                           [ 26%]
+tests/test_pipeline.py::test_unique_shot_ids PASSED                      [ 33%]
+tests/test_pipeline.py::test_planned_duration PASSED                     [ 40%]
+tests/test_pipeline.py::test_required_narration_and_subtitles PASSED     [ 46%]
+tests/test_pipeline.py::test_cache_key_is_deterministic PASSED           [ 53%]
+tests/test_pipeline.py::test_cache_key_order_independent PASSED          [ 60%]
+tests/test_pipeline.py::test_cache_invalidates_changed_prompt PASSED     [ 66%]
+tests/test_pipeline.py::test_cache_invalidates_changed_seed PASSED       [ 73%]
+tests/test_pipeline.py::test_selective_keyframe_regeneration PASSED      [ 80%]
+tests/test_pipeline.py::test_local_production_assets PASSED              [ 86%]
+tests/test_pipeline.py::test_final_timeline PASSED                       [ 93%]
+tests/test_pipeline.py::test_final_video_outputs PASSED                  [100%]
+
+============================= 15 passed in 0.88s ==============================

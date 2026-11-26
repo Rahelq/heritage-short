@@ -1,0 +1,112 @@
+
+{
+  "title": "The Roots of My Dreams",
+  "title_amharic": "የሕልሜ ሥሮች",
+  "language": "am",
+  "subtitle_language": "en",
+  "target_duration_seconds": 88,
+  "visual_style": "Semi-realistic cinematic illustration, authentic rural Ethiopian heritage, subtle painterly textures, earthy colors, natural lighting, emotional storytelling",
+  "music": {
+    "prompt": "Original emotional Ethiopian-inspired instrumental soundtrack, gentle masenqo, krar, washint and soft percussion, beginning melancholic and gradually becoming hopeful, peaceful and uplifting. No vocals.",
+    "duration_seconds": 88
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "duration": 5,
+      "narration": "እኔ ስለወደፊቴ ማሰብ ከመጀመሬ በፊት፣ አያቴ ለሕይወቷ ትታገል ነበር።",
+      "subtitle": "Before I could dream of my future, my grandmother was fighting for her own.",
+      "image_prompt": "Close-up of a rural Ethiopian little girl's hands holding roasted corn, worn cotton clothing, early morning sunlight, emotional cinematic composition.",
+      "motion_prompt": "Slow camera push toward the child's hands, gentle natural movement."
+    },
+    {
+      "id": "S02",
+      "duration": 9,
+      "narration": "ገና በሕፃንነቷ ወላጆቿ ተለያዩ። በጨካኝ የእንጀራ እናቷ ቤት፣ ከዕድሜዋ በላይ ትሠራ ነበር።",
+      "subtitle": "Her parents separated in her infancy. Under a harsh stepmother, she worked far beyond her age.",
+      "image_prompt": "Young Ethiopian girl performing household chores outside a traditional rural home, hardworking child, historical countryside, muted earthy colors.",
+      "motion_prompt": "Gentle sideways camera movement, subtle movement of clothing in the wind."
+    },
+    {
+      "id": "S03",
+      "duration": 10,
+      "narration": "ቆሎ በኪሷ ይዛ ከብት ትጠብቅ ነበር። በዱር ፍሬና በዓሣ ትኖር ነበር። አንዳንዴም ከረሃብ የተነሳ አፈር ትበላ ነበር።",
+      "subtitle": "She herded cattle with roasted corn in her pockets, surviving on wild fruits and fish. Sometimes hunger drove her to eat soil.",
+      "image_prompt": "Young Ethiopian girl herding cattle near a peaceful countryside river, wild fruit bushes, vast rural landscape, reflective atmosphere.",
+      "motion_prompt": "Slow panoramic movement, cattle grazing and river flowing gently."
+    },
+    {
+      "id": "S04",
+      "duration": 6,
+      "narration": "ማታ ላይ አባቷ በእጁ የሚያጎርሳት ጉርሻ፣ ትልቅ መጽናኛዋ ነበር።",
+      "subtitle": "Her greatest comfort was her father feeding her with his own hands at night.",
+      "image_prompt": "Tender moment of an Ethiopian father feeding his young daughter by hand inside a traditional rural home, warm evening firelight.",
+      "motion_prompt": "Slow cinematic push-in, subtle flickering firelight."
+    },
+    {
+      "id": "S05",
+      "duration": 8,
+      "narration": "በአሥራ አንድ ዓመቷ ለትዳር ተሰጠች። ሁለት ጊዜ ሸሽታ ወደ አባቷ ተመለሰች።",
+      "subtitle": "At eleven, she was married off. Twice, she escaped and returned to her father.",
+      "image_prompt": "Silhouette of a young Ethiopian girl walking alone toward her father's village at dusk, distant cattle shelter, symbolic portrayal of courage.",
+      "motion_prompt": "Slow tracking camera, gentle movement through the darkening countryside."
+    },
+    {
+      "id": "S06",
+      "duration": 7,
+      "narration": "በኋላም ከወንድ አያቴ ጋር ከምንም ተነስተው ኑሯቸውን ጀመሩ።",
+      "subtitle": "Eventually, she and my grandfather began a life together with almost nothing.",
+      "image_prompt": "Young adult Ethiopian rural couple standing beside a modest traditional home, hopeful expressions, sunrise, humble beginnings.",
+      "motion_prompt": "Slow camera pullback revealing their rural home and surrounding landscape."
+    },
+    {
+      "id": "S07",
+      "duration": 8,
+      "narration": "ሌቦች ከብቶቻቸውንና ቀፎዎቻቸውን በሰረቁ ቁጥር፣ ተስፋ ሳይቆርጡ እንደገና ተነሱ።",
+      "subtitle": "Whenever thieves took their cattle or beehives, they rebuilt what they had lost.",
+      "image_prompt": "Ethiopian farming couple rebuilding a damaged cattle enclosure beside empty traditional beehive stands, determined expressions, rural Ethiopia.",
+      "motion_prompt": "Subtle working movements, slow cinematic camera pan."
+    },
+    {
+      "id": "S08",
+      "duration": 10,
+      "narration": "በፍቅርና በትጋት አሥር የሚጠጉ ልጆችን አሳደጉ። ልጆቻቸው ተምረው የተሻለ ሕይወት እንዲኖራቸው ብዙ ደከሙ።",
+      "subtitle": "Through love and hard work, they raised around ten children, sacrificing to give them education and a better life.",
+      "image_prompt": "Ethiopian rural parents proudly watching their children carrying schoolbooks toward school, warm sunlight, hopeful family atmosphere.",
+      "motion_prompt": "Children walking gently toward school, slow camera movement."
+    },
+    {
+      "id": "S09",
+      "duration": 6,
+      "narration": "በስተመጨረሻም መንኩሰው፣ ሕይወታቸውን ለእግዚአብሔር ሰጡ።",
+      "subtitle": "Later in life, they devoted themselves to God through monastic vows.",
+      "image_prompt": "Elderly Ethiopian Orthodox monk and nun in traditional monastic clothing standing peacefully near an Ethiopian church, soft morning light, respectful spiritual atmosphere.",
+      "motion_prompt": "Gentle camera push-in, peaceful environmental movement."
+    },
+    {
+      "id": "S10",
+      "duration": 9,
+      "narration": "እኔንም አሳደጉኝ። አያቴ ትምህርቴን እንዳከብርና በዓላማዬ እንድጸና አስተማረችኝ።",
+      "subtitle": "They raised me, too. My grandmother taught me to value education and remain committed to my dreams.",
+      "image_prompt": "Elderly Ethiopian grandmother sitting beside her granddaughter studying schoolbooks, warm loving household atmosphere, tender intergenerational connection.",
+      "motion_prompt": "Slow camera movement toward their hands and open books."
+    },
+    {
+      "id": "S11",
+      "duration": 7,
+      "narration": "ዛሬ ሕልሜን ስከተል፣ የእነሱን አሻራ ይዤ ነው። ሕልሜ ከእኔ አልጀመረም። ከእነሱ ነው የጀመረው።",
+      "subtitle": "Today, I carry their legacy with me. My dreams did not begin with me. They began with them.",
+      "image_prompt": "Young Ethiopian woman holding books close to her heart, standing in golden sunlight, hopeful expression, symbolic legacy of education and family sacrifice.",
+      "motion_prompt": "Slow cinematic pullback into warm golden light."
+    },
+    {
+      "id": "S12",
+      "duration": 3,
+      "narration": "",
+      "subtitle": "",
+      "image_prompt": "Simple dark warm-toned background with subtle film grain.",
+      "motion_prompt": "Gentle fade to black.",
+      "end_card": "The Roots of My Dreams\nInspired by a true family story\nCreated with AI"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Heritage Short Storyboard",
+  "type": "object",
+  "required": [
+    "title",
+    "title_amharic",
+    "language",
+    "subtitle_language",
+    "target_duration_seconds",
+    "visual_style",
+    "music",
+    "shots"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title_amharic": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "subtitle_language": {
+      "type": "string"
+    },
+    "target_duration_seconds": {
+      "type": "number",
+      "minimum": 60,
+      "maximum": 90
+    },
+    "visual_style": {
+      "type": "string",
+      "minLength": 1
+    },
+    "music": {
+      "type": "object",
+      "required": ["prompt", "duration_seconds"],
+      "properties": {
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "duration_seconds": {
+          "type": "number",
+          "minimum": 60,
+          "maximum": 90
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "duration",
+          "narration",
+          "subtitle",
+          "image_prompt",
+          "motion_prompt"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^S[0-9]{2}$"
+          },
+          "duration": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "narration": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "image_prompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "motion_prompt": {
+            "type": "string"
+          },
+          "end_card": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
